@@ -24,5 +24,5 @@ spring.profiles.active=subversion
 
 
 特别注意  svn 环境 需要 引入 SVN jar包 
-<groupId>org.tmatesoft.svnkit</groupId>
-<artifactId>svnkit</artifactId>
+`<groupId>org.tmatesoft.svnkit</groupId>`
+`<artifactId>svnkit</artifactId>`
