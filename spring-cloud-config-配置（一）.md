@@ -1,9 +1,11 @@
 1、config 默认Git加载
 通过spring.cloud.config.server.git.uri指定配置信息存储的git地址，比如：https://github.com/spring-cloud-samples/config-repo
+
 2、加载本地开发环境
 ### config server native
 spring.profiles.active=native
 spring.cloud.config.server.native.searchLocations=classpath:/config
+
 3、加载 本地物理环境
 spring.profiles.active=native
 spring.cloud.config.server.native.searchLocations=file:E:\\Java\\Workspaces\\sts\\doc\\file\\config
